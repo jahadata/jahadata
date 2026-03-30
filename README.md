@@ -2,6 +2,11 @@
 
 Start learning how to use Github
 
+adding tech stack here
+dynatrace
+opsgenie
+datadog
+
 <!--
 **jahadata/jahadata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
